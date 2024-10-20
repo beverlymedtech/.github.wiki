@@ -15,5 +15,5 @@ This is a standard research model.
 The research begins by ensuring the right use of language. We then look for papers.
 Articles for BVMD OSO can be incorporated here.
 
-We then frame the problem of biology and information dissuasion in a way where large scale, open programming languages models would be the ideal solution.
+We then frame problems of biology and information dissuasion in a way where large scale, open programming languages models would be the ideal solution.
 
